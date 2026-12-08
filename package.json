@@ -1,0 +1,25 @@
+{
+  "name": "scwrap-scrapers-template",
+  "private": true,
+  "description": "Scwrap Scrapers for an instance that already runs, checked and deployed with the scwrap CLI.",
+  "type": "module",
+  "packageManager": "pnpm@11.3.0",
+  "engines": {
+    "node": ">=24.18.0"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "check": "scripts/deploy.sh check",
+    "deploy": "scripts/deploy.sh deploy",
+    "scwrap": "scwrap"
+  },
+  "dependencies": {
+    "@scwrap/deploy": "0.14.0",
+    "@scwrap/domain": "0.14.0",
+    "effect": "4.2.0"
+  },
+  "devDependencies": {
+    "@types/node": "24.13.6",
+    "typescript": "7.0.2"
+  }
+}

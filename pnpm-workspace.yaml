@@ -1,0 +1,10 @@
+allowBuilds:
+  esbuild: true
+
+overrides:
+  "@effect/platform-node-shared": "4.2.0"
+
+minimumReleaseAgeExclude:
+  - "@scwrap/*"
+  - "effect"
+  - "@effect/*"
