@@ -5,7 +5,7 @@
 ## Set up
 
 1. Create a repository from this template and run `pnpm install`.
-2. Get a token for the instance from its admin: an [access table](https://scwrap.dev/instance/infrastructure#the-access-table) entry with `run` and `deploy` on a prefix of your own, such as `acme-*`. Name every Scraper with that prefix.
+2. Ask the instance's admin to add you as a user; their link shows your first token. Make one for this repository's CI with `scwrap tokens create ci`. Your Scrapers deploy under your user's prefix, such as `acme/hn-top`, and stay private to you until you share them with `scwrap share acme/hn-top run`.
 3. In the repository's settings, under **Secrets and variables → Actions**, add the variable `SCWRAP_INSTANCE_URL` (the instance's HTTPS origin, such as `https://scwrap.example.com`) and the secret `SCWRAP_INSTANCE_TOKEN`.
 4. Replace `scrapers/hn-top.ts` with your first Scraper and push to `main`.
 
