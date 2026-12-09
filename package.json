@@ -14,8 +14,8 @@
     "scwrap": "scwrap"
   },
   "dependencies": {
-    "@scwrap/deploy": "0.15.0",
-    "@scwrap/domain": "0.15.0",
+    "@scwrap/deploy": "0.16.0",
+    "@scwrap/domain": "0.16.0",
     "effect": "4.2.0"
   },
   "devDependencies": {
