@@ -10,6 +10,10 @@ on:
 permissions:
   contents: read
 
+concurrency:
+  group: scwrap-deploy-${{ github.ref }}
+  cancel-in-progress: false
+
 jobs:
   check:
     name: Typecheck and build on the instance
@@ -49,9 +53,6 @@ jobs:
     if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main' && vars.SCWRAP_INSTANCE_URL != ''
     runs-on: ubuntu-latest
     timeout-minutes: 30
-    concurrency:
-      group: scwrap-deploy
-      cancel-in-progress: false
     env:
       SCWRAP_INSTANCE_URL: ${{ vars.SCWRAP_INSTANCE_URL }}
       SCWRAP_INSTANCE_TOKEN: ${{ secrets.SCWRAP_INSTANCE_TOKEN }}
@@ -73,5 +74,5 @@ jobs:
       - name: Install dependencies
         run: pnpm install --frozen-lockfile
 
-      - name: Deploy every changed Scraper
+      - name: Deploy the changed Scrapers together
         run: pnpm run deploy
