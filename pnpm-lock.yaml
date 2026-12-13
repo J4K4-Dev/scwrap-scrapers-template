@@ -12,11 +12,11 @@ importers:
   .:
     dependencies:
       '@scwrap/deploy':
-        specifier: 0.17.0
-        version: 0.17.0(effect@4.2.0)
+        specifier: 0.18.0
+        version: 0.18.0(effect@4.2.0)
       '@scwrap/domain':
-        specifier: 0.17.0
-        version: 0.17.0(effect@4.2.0)
+        specifier: 0.18.0
+        version: 0.18.0(effect@4.2.0)
       effect:
         specifier: 4.2.0
         version: 4.2.0
@@ -174,19 +174,19 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@scwrap/client@0.17.0':
-    resolution: {integrity: sha512-F6SURr6hThEpwZvpiX6YUGJ1OpRWdWrgj3/v2OiVii7plEO9+d1VekzPZRxRC9hhb4c4XIzpi9IykxR8yE4mZQ==}
+  '@scwrap/client@0.18.0':
+    resolution: {integrity: sha512-fw6dl40S4z8ppbD6EyQgzXf+eLds123KDZGcZFDJkzjNMfIdtN6MEr2zDPoKAb9ZvzKQVzOixksrfcUpwsUffw==}
     peerDependencies:
       effect: 4.2.0
 
-  '@scwrap/deploy@0.17.0':
-    resolution: {integrity: sha512-QXw38ykHFvBrMReC1gC9yi/uPKA2y1bcylsPrdU4pLl4nAjNLHrrB4udl3h//OG/HWcQjyaEoLls37ezfZYJOA==}
+  '@scwrap/deploy@0.18.0':
+    resolution: {integrity: sha512-pPjxsXwxlrggQc18W0ff63KkrQ5xfB8pUrUahv+yvn/vBDPC36LugYRgAPV1ces6K2lPjj4uWZGqjLAFrnYfJw==}
     hasBin: true
     peerDependencies:
       effect: 4.2.0
 
-  '@scwrap/domain@0.17.0':
-    resolution: {integrity: sha512-vTq4D669xPcbJsR8ReQNkmSp39hZlkJL4fNiN42nfXnDUFu4xSO/oyzAIj6ZLXE7Mjc0nHl9YwuM4vM+zuVWqw==}
+  '@scwrap/domain@0.18.0':
+    resolution: {integrity: sha512-9YqM6kon6oGZ1S8dhXsZfNfofsWLD/24MzvE2ql9i3EuwbaFNB6pIcjG2DdyEfh1uXu6Zi0j/USIZIyJH/YVSA==}
     peerDependencies:
       effect: 4.2.0
 
@@ -424,23 +424,23 @@ snapshots:
   '@esbuild/win32-x64@0.21.5':
     optional: true
 
-  '@scwrap/client@0.17.0(effect@4.2.0)':
+  '@scwrap/client@0.18.0(effect@4.2.0)':
     dependencies:
-      '@scwrap/domain': 0.17.0(effect@4.2.0)
+      '@scwrap/domain': 0.18.0(effect@4.2.0)
       effect: 4.2.0
 
-  '@scwrap/deploy@0.17.0(effect@4.2.0)':
+  '@scwrap/deploy@0.18.0(effect@4.2.0)':
     dependencies:
       '@effect/platform-node-shared': 4.2.0(effect@4.2.0)
-      '@scwrap/client': 0.17.0(effect@4.2.0)
-      '@scwrap/domain': 0.17.0(effect@4.2.0)
+      '@scwrap/client': 0.18.0(effect@4.2.0)
+      '@scwrap/domain': 0.18.0(effect@4.2.0)
       effect: 4.2.0
       esbuild: 0.21.5
     transitivePeerDependencies:
       - bufferutil
       - utf-8-validate
 
-  '@scwrap/domain@0.17.0(effect@4.2.0)':
+  '@scwrap/domain@0.18.0(effect@4.2.0)':
     dependencies:
       effect: 4.2.0
 
